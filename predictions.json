@@ -2765,11 +2765,11 @@
       "predicted_home_score": 21,
       "predicted_away_score": 22,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "KC",
+      "actual_home_score": 10,
+      "actual_away_score": 17,
+      "correct": true,
+      "settled_at": "2026-12-04T06:28:36.988656+00:00"
     },
     "2026-13-DET-ATL": {
       "season": 2026,
@@ -2995,9 +2995,9 @@
   },
   "summary": {
     "season": 2026,
-    "total_settled": 161,
-    "total_correct": 111,
-    "accuracy": 0.689,
+    "total_settled": 162,
+    "total_correct": 112,
+    "accuracy": 0.691,
     "by_week": {
       "2": {
         "total": 15,
@@ -3042,8 +3042,12 @@
       "12": {
         "total": 16,
         "correct": 13
+      },
+      "13": {
+        "total": 1,
+        "correct": 1
       }
     },
-    "updated_at": "2026-12-03T05:46:54.853430+00:00"
+    "updated_at": "2026-12-04T06:28:36.988656+00:00"
   }
 }
