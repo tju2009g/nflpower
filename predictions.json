@@ -2782,11 +2782,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 26,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "DET",
+      "actual_home_score": 12,
+      "actual_away_score": 20,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-JAX-CHI": {
       "season": 2026,
@@ -2799,11 +2799,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 24,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "CHI",
+      "actual_home_score": 27,
+      "actual_away_score": 9,
+      "correct": false,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-CIN-CLE": {
       "season": 2026,
@@ -2816,11 +2816,11 @@
       "predicted_home_score": 20,
       "predicted_away_score": 24,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "CLE",
+      "actual_home_score": 27,
+      "actual_away_score": 10,
+      "correct": false,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-GB-NO": {
       "season": 2026,
@@ -2833,11 +2833,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 23,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "GB",
+      "actual_home_score": 20,
+      "actual_away_score": 33,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-SF-NYG": {
       "season": 2026,
@@ -2850,11 +2850,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 25,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "SF",
+      "actual_home_score": 23,
+      "actual_away_score": 33,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-LAC-TB": {
       "season": 2026,
@@ -2867,11 +2867,11 @@
       "predicted_home_score": 24,
       "predicted_away_score": 20,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "TB",
+      "actual_home_score": 20,
+      "actual_away_score": 12,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-WAS-TEN": {
       "season": 2026,
@@ -2884,11 +2884,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 25,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "TEN",
+      "actual_home_score": 27,
+      "actual_away_score": 20,
+      "correct": false,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-PHI-ARI": {
       "season": 2026,
@@ -2901,11 +2901,11 @@
       "predicted_home_score": 21,
       "predicted_away_score": 24,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "ARI",
+      "actual_home_score": 39,
+      "actual_away_score": 38,
+      "correct": false,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-MIA-DEN": {
       "season": 2026,
@@ -2918,11 +2918,11 @@
       "predicted_home_score": 23,
       "predicted_away_score": 19,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "DEN",
+      "actual_home_score": 41,
+      "actual_away_score": 10,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-CAR-MIN": {
       "season": 2026,
@@ -2935,11 +2935,11 @@
       "predicted_home_score": 23,
       "predicted_away_score": 21,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "MIN",
+      "actual_home_score": 30,
+      "actual_away_score": 17,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-BUF-NE": {
       "season": 2026,
@@ -2952,11 +2952,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 25,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "NE",
+      "actual_home_score": 26,
+      "actual_away_score": 24,
+      "correct": false,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-HOU-PIT": {
       "season": 2026,
@@ -2969,11 +2969,11 @@
       "predicted_home_score": 22,
       "predicted_away_score": 22,
       "predicted_at": "2026-12-02T00:35:00.555495+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "PIT",
+      "actual_home_score": 13,
+      "actual_away_score": 10,
+      "correct": true,
+      "settled_at": "2026-12-07T17:43:10.081392+00:00"
     },
     "2026-13-DAL-SEA": {
       "season": 2026,
@@ -2995,9 +2995,9 @@
   },
   "summary": {
     "season": 2026,
-    "total_settled": 162,
-    "total_correct": 112,
-    "accuracy": 0.691,
+    "total_settled": 174,
+    "total_correct": 119,
+    "accuracy": 0.684,
     "by_week": {
       "2": {
         "total": 15,
@@ -3044,10 +3044,10 @@
         "correct": 13
       },
       "13": {
-        "total": 1,
-        "correct": 1
+        "total": 13,
+        "correct": 8
       }
     },
-    "updated_at": "2026-12-06T14:47:04.452890+00:00"
+    "updated_at": "2026-12-07T17:43:10.081392+00:00"
   }
 }
