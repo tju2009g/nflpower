@@ -3003,11 +3003,11 @@
       "predicted_home_score": 20,
       "predicted_away_score": 22,
       "predicted_at": "2026-12-08T17:19:46.416089+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "MIN",
+      "actual_home_score": 9,
+      "actual_away_score": 10,
+      "correct": true,
+      "settled_at": "2026-12-11T22:33:34.750826+00:00"
     },
     "2026-14-TB-BAL": {
       "season": 2026,
@@ -3250,9 +3250,9 @@
   },
   "summary": {
     "season": 2026,
-    "total_settled": 175,
-    "total_correct": 120,
-    "accuracy": 0.686,
+    "total_settled": 176,
+    "total_correct": 121,
+    "accuracy": 0.688,
     "by_week": {
       "2": {
         "total": 15,
@@ -3301,8 +3301,12 @@
       "13": {
         "total": 14,
         "correct": 9
+      },
+      "14": {
+        "total": 1,
+        "correct": 1
       }
     },
-    "updated_at": "2026-12-10T21:31:26.305627+00:00"
+    "updated_at": "2026-12-11T22:33:34.750826+00:00"
   }
 }
