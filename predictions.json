@@ -3275,11 +3275,11 @@
       "predicted_home_score": 19,
       "predicted_away_score": 24,
       "predicted_at": "2026-12-16T01:40:22.986760+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "SEA",
+      "actual_home_score": 17,
+      "actual_away_score": 25,
+      "correct": true,
+      "settled_at": "2026-12-20T11:17:32.078219+00:00"
     },
     "2026-15-CHI-BUF": {
       "season": 2026,
@@ -3292,11 +3292,11 @@
       "predicted_home_score": 24,
       "predicted_away_score": 24,
       "predicted_at": "2026-12-16T01:40:22.986760+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "BUF",
+      "actual_home_score": 34,
+      "actual_away_score": 28,
+      "correct": true,
+      "settled_at": "2026-12-20T11:17:32.078219+00:00"
     },
     "2026-15-CIN-CAR": {
       "season": 2026,
@@ -3522,9 +3522,9 @@
   },
   "summary": {
     "season": 2026,
-    "total_settled": 191,
-    "total_correct": 132,
-    "accuracy": 0.691,
+    "total_settled": 193,
+    "total_correct": 134,
+    "accuracy": 0.694,
     "by_week": {
       "2": {
         "total": 15,
@@ -3579,10 +3579,10 @@
         "correct": 11
       },
       "15": {
-        "total": 1,
-        "correct": 1
+        "total": 3,
+        "correct": 3
       }
     },
-    "updated_at": "2026-12-19T11:08:59.650159+00:00"
+    "updated_at": "2026-12-20T11:17:32.078219+00:00"
   }
 }
