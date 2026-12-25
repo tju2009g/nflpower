@@ -3530,11 +3530,11 @@
       "predicted_home_score": 20,
       "predicted_away_score": 24,
       "predicted_at": "2026-12-22T13:04:27.492545+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "HOU",
+      "actual_home_score": 13,
+      "actual_away_score": 17,
+      "correct": true,
+      "settled_at": "2026-12-25T12:44:53.418708+00:00"
     },
     "2026-16-GB-CHI": {
       "season": 2026,
@@ -3794,9 +3794,9 @@
   },
   "summary": {
     "season": 2026,
-    "total_settled": 205,
-    "total_correct": 140,
-    "accuracy": 0.683,
+    "total_settled": 206,
+    "total_correct": 141,
+    "accuracy": 0.684,
     "by_week": {
       "2": {
         "total": 15,
@@ -3853,8 +3853,12 @@
       "15": {
         "total": 15,
         "correct": 9
+      },
+      "16": {
+        "total": 1,
+        "correct": 1
       }
     },
-    "updated_at": "2026-12-24T12:53:16.805011+00:00"
+    "updated_at": "2026-12-25T12:44:53.418708+00:00"
   }
 }
