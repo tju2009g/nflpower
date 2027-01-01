@@ -3802,11 +3802,11 @@
       "predicted_home_score": 26,
       "predicted_away_score": 22,
       "predicted_at": "2026-12-29T14:06:02.651065+00:00",
-      "actual_winner": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "correct": null,
-      "settled_at": null
+      "actual_winner": "CIN",
+      "actual_home_score": 37,
+      "actual_away_score": 30,
+      "correct": true,
+      "settled_at": "2027-01-01T14:03:11.412741+00:00"
     },
     "2026-17-WAS-JAX": {
       "season": 2026,
@@ -4066,9 +4066,9 @@
   },
   "summary": {
     "season": 2026,
-    "total_settled": 221,
-    "total_correct": 151,
-    "accuracy": 0.683,
+    "total_settled": 222,
+    "total_correct": 152,
+    "accuracy": 0.685,
     "by_week": {
       "2": {
         "total": 15,
@@ -4129,8 +4129,12 @@
       "16": {
         "total": 16,
         "correct": 11
+      },
+      "17": {
+        "total": 1,
+        "correct": 1
       }
     },
-    "updated_at": "2026-12-31T13:35:31.408880+00:00"
+    "updated_at": "2027-01-01T14:03:11.412741+00:00"
   }
 }
